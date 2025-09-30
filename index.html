@@ -8,26 +8,28 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style-pages.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
 </head>
 <body>
 
     <header>
         <div class="container">
-            <a href="#" class="logo">
+            <a href="index.html" class="logo">
                 <img src="Gemini_Generated_Image_zsyzmzsyzmzsyzmz.png" alt="Logo Samambaia Festas & Doces" style="height: 60px;">
             </a>
             <nav>
                 <ul>
-                    <li><a href="#kits-infantis">Kits Infantis</a></li>
-                    <li><a href="#kits-adultos">Kits Adultos</a></li>
-                    <li><a href="#diferenciais">Diferenciais</a></li>
-                    <li><a href="#contato">Contato</a></li>
+                    <li><a href="index.html#kits-infantis">Kits Infantis</a></li>
+                    <li><a href="index.html#kits-adultos">Kits Adultos</a></li>
+                    <li><a href="index.html#calculadora">Calculadora</a></li>
                 </ul>
             </nav>
-            <div class="cart-icon" id="open-cart-btn">
-                <i class="fas fa-shopping-cart"></i>
-                <span class="cart-count">0</span>
+            <div class="header-icons">
+                <a href="carrinho.html" title="Ver Carrinho" class="cart-icon-main" id="main-cart-link">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </a>
             </div>
         </div>
     </header>
@@ -45,27 +47,36 @@
             <div class="container">
                 <h2>Festas Infantis</h2>
                 <div class="product-grid">
-                    <div class="product-card" data-product-id="infantil-selva" data-product-name="Kit Aventura na Selva" data-product-price="249.90">
-                        <img src="selva.png" alt="Decoração de festa infantil com tema selva">
-                        <h3>Kit Aventura na Selva</h3>
-                        <p>Leões, macacos e muita diversão.</p>
-                        <span class="price">R$ 249,90</span>
-                        <button class="add-to-cart-btn">Adicionar ao Carrinho</button>
-                    </div>
-                    <div class="product-card" data-product-id="infantil-fundo-mar" data-product-name="Kit Fundo do Mar Encantado" data-product-price="259.90">
-                        <img src="mar.png" alt="Decoração de festa infantil com tema fundo do mar">
-                        <h3>Kit Fundo do Mar Encantado</h3>
-                        <p>Sereias, conchas e um oceano de magia.</p>
-                        <span class="price">R$ 259,90</span>
-                        <button class="add-to-cart-btn">Adicionar ao Carrinho</button>
-                    </div>
-                    <div class="product-card" data-product-id="infantil-espacial" data-product-name="Kit Viagem Espacial" data-product-price="279.90">
-                        <img src="viagem.png" alt="Decoração de festa infantil com tema espacial">
-                        <h3>Kit Viagem Espacial</h3>
-                        <p>Foguetes, planetas e estrelas para uma festa.</p>
-                        <span class="price">R$ 279,90</span>
-                        <button class="add-to-cart-btn">Adicionar ao Carrinho</button>
-                    </div>
+                    <a href="produto.html" class="product-card-link" data-product-id="infantil-selva">
+                        <div class="product-card" data-product-name="Kit Aventura na Selva" data-product-price="249.90" 
+                             data-product-description="Leve a magia da selva para sua festa! Este kit inclui um painel vibrante com leões, macacos e zebras, balões em tons de verde e dourado, toalha de mesa temática e displays de animais para decorar. Perfeito para pequenos exploradores corajosos.">
+                            <img src="selva.png" alt="Decoração de festa infantil com tema selva">
+                            <h3>Kit Aventura na Selva</h3>
+                            <p>Leões, macacos e muita diversão para a criançada.</p>
+                            <span class="price">R$ 249,90</span>
+                            <button type="button" class="view-kit-btn">Ver Detalhes</button>
+                        </div>
+                    </a>
+                    <a href="produto.html" class="product-card-link" data-product-id="infantil-fundo-mar">
+                        <div class="product-card" data-product-name="Kit Fundo do Mar Encantado" data-product-price="259.90"
+                             data-product-description="Mergulhe em um oceano de magia com sereias, peixinhos e tesouros escondidos. O kit acompanha painel do fundo do mar, arco de balões em tons de azul, prata e branco, conchas decorativas e um bolo fake encantador. A festa dos sonhos para quem ama o mar.">
+                            <img src="mar.png" alt="Decoração de festa infantil com tema fundo do mar">
+                            <h3>Kit Fundo do Mar Encantado</h3>
+                            <p>Sereias, conchas e um oceano de magia.</p>
+                            <span class="price">R$ 259,90</span>
+                            <button type="button" class="view-kit-btn">Ver Detalhes</button>
+                        </div>
+                    </a>
+                    <a href="produto.html" class="product-card-link" data-product-id="infantil-espacial">
+                        <div class="product-card" data-product-name="Kit Viagem Espacial" data-product-price="279.90"
+                             data-product-description="Prepare-se para decolar! Uma decoração completa com painel de galáxia, balões em azul, roxo e prata, planetas, estrelas, foguetes e astronautas. Ideal para uma festa de outro mundo que vai impressionar todos os convidados.">
+                            <img src="viagem.png" alt="Decoração de festa infantil com tema espacial">
+                            <h3>Kit Viagem Espacial</h3>
+                            <p>Foguetes, planetas e estrelas para uma festa.</p>
+                            <span class="price">R$ 279,90</span>
+                            <button type="button" class="view-kit-btn">Ver Detalhes</button>
+                        </div>
+                    </a>
                 </div>
             </div>
         </section>
@@ -74,28 +85,52 @@
             <div class="container">
                 <h2>Eventos Adultos</h2>
                 <div class="product-grid">
-                    <div class="product-card" data-product-id="adulto-tropical" data-product-name="Kit Noite Tropical" data-product-price="299.90">
-                        <img src="tropical.png" alt="Decoração de festa adulta com tema tropical">
-                        <h3>Kit Noite Tropical</h3>
-                        <p>Folhagens, flores e um clima de verão.</p>
-                        <span class="price">R$ 299,90</span>
-                        <button class="add-to-cart-btn">Adicionar ao Carrinho</button>
-                    </div>
-                    <div class="product-card" data-product-id="adulto-boteco" data-product-name="Kit Boteco Chic" data-product-price="319.90">
-                        <img src="boteco.png" alt="Decoração de festa adulta com tema boteco">
-                        <h3>Kit Boteco Chic</h3>
-                        <p>Estilo e descontração para um happy hour.</p>
-                        <span class="price">R$ 319,90</span>
-                        <button class="add-to-cart-btn">Adicionar ao Carrinho</button>
-                    </div>
-                    <div class="product-card" data-product-id="adulto-corporativo" data-product-name="Kit Corporativo Moderno" data-product-price="349.90">
-                        <img src="corporativo.png" alt="Decoração para evento corporativo">
-                        <h3>Kit Corporativo Moderno</h3>
-                        <p>Design sóbrio e elegante para eventos.</p>
-                        <span class="price">R$ 349,90</span>
-                        <button class="add-to-cart-btn">Adicionar ao Carrinho</button>
-                    </div>
+                     <a href="produto.html" class="product-card-link" data-product-id="adulto-tropical">
+                        <div class="product-card" data-product-name="Kit Noite Tropical" data-product-price="299.90"
+                             data-product-description="Crie um paraíso tropical na sua casa. Este kit sofisticado vem com painel de folhagens, arco de balões desconstruído em tons de verde, rosa e dourado, arranjos de flores, tochas decorativas e sousplats de folha de palmeira. Perfeito para aniversários e confraternizações de verão.">
+                            <img src="tropical.png" alt="Decoração de festa adulta com tema tropical">
+                            <h3>Kit Noite Tropical</h3>
+                            <p>Folhagens, flores e um clima de verão.</p>
+                            <span class="price">R$ 299,90</span>
+                            <button type="button" class="view-kit-btn">Ver Detalhes</button>
+                        </div>
+                    </a>
+                     <a href="produto.html" class="product-card-link" data-product-id="adulto-boteco">
+                        <div class="product-card" data-product-name="Kit Boteco Chic" data-product-price="319.90"
+                             data-product-description="Transforme seu evento em um boteco cheio de estilo! O kit inclui um painel lousa personalizável, varal de luzes, toalha xadrez, porta-copos temáticos e plaquinhas divertidas. Ideal para um happy hour descontraído, aniversários e encontros com amigos.">
+                            <img src="boteco.png" alt="Decoração de festa adulta com tema boteco">
+                            <h3>Kit Boteco Chic</h3>
+                            <p>Estilo e descontração para um happy hour.</p>
+                            <span class="price">R$ 319,90</span>
+                            <button type="button" class="view-kit-btn">Ver Detalhes</button>
+                        </div>
+                    </a>
+                     <a href="produto.html" class="product-card-link" data-product-id="adulto-corporativo">
+                        <div class="product-card" data-product-name="Kit Corporativo Moderno" data-product-price="349.90"
+                             data-product-description="Impressione em seu evento empresarial com este kit sóbrio e elegante. Composto por um painel minimalista, arranjos de flores brancas, louças modernas e iluminação focada. Perfeito para lançamentos de produtos, reuniões importantes e confraternizações de fim de ano.">
+                            <img src="corporativo.png" alt="Decoração para evento corporativo">
+                            <h3>Kit Corporativo Moderno</h3>
+                            <p>Design sóbrio e elegante para eventos.</p>
+                            <span class="price">R$ 349,90</span>
+                            <button type="button" class="view-kit-btn">Ver Detalhes</button>
+                        </div>
+                    </a>
                 </div>
+            </div>
+        </section>
+
+        <section id="calculadora" class="calculator-section">
+            <div class="container">
+                <h2>Planeje sua Festa!</h2>
+                <p>Não sabe quanto comprar? Use nossa calculadora!</p>
+                <div class="calculator-form">
+                    <div class="form-group">
+                        <label for="guests">Número de Convidados:</label>
+                        <input type="number" id="guests" value="20" min="1">
+                    </div>
+                    <button id="calculate-btn" class="cta-button">Calcular</button>
+                </div>
+                <div id="calculator-results" class="calculator-results"></div>
             </div>
         </section>
 
@@ -103,7 +138,7 @@
             <div class="container">
                 <h2>Por que escolher a Samambaia Festas?</h2>
                 <div class="features-grid">
-                    <div class="feature-item">
+                     <div class="feature-item">
                         <i class="fas fa-box-open"></i>
                         <h3>Praticidade Total</h3>
                         <p>Receba em casa um kit completo e pronto para usar.</p>
@@ -123,16 +158,16 @@
         </section>
     </main>
 
-    <footer id="contato">
+    <footer>
         <div class="container">
             <div class="footer-content">
                 <h3>Samambaia Festas & Doces</h3>
                 <p>Transformando momentos em memórias inesquecíveis.</p>
-<div class="social-links">
-    <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
-    <a href="#"><i class="fab fa-facebook-f"></i> Facebook</a>
-    <a href="#"><i class="fab fa-whatsapp"></i> WhatsApp</a>
-</div>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+                    <a href="#"><i class="fab fa-facebook-f"></i> Facebook</a>
+                    <a href="#"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                </div>
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2025 Samambaia Festas & Doces. Todos os direitos reservados.</p>
@@ -140,24 +175,8 @@
         </div>
     </footer>
 
-    <div class="cart-sidebar" id="cart-sidebar">
-        <div class="cart-header">
-            <h2>Meu Carrinho</h2>
-            <button class="close-cart-btn" id="close-cart-btn"><i class="fas fa-times"></i></button>
-        </div>
-        <div class="cart-items" id="cart-items">
-            <p class="empty-cart-message">Seu carrinho está vazio.</p>
-        </div>
-        <div class="cart-footer">
-            <div class="cart-total">
-                <span>Total:</span>
-                <span id="cart-total-price">R$ 0,00</span>
-            </div>
-            <button class="checkout-btn">Finalizar Compra</button>
-        </div>
-    </div>
+    <div class="cart-sidebar" id="cart-sidebar"></div>
 
     <script src="script.js"></script>
-    
 </body>
 </html>
